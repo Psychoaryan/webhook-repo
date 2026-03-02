@@ -1,0 +1,3 @@
+body { font-family: Arial; text-align: center; }
+#events { width: 60%; margin: auto; }
+.event-card { background: white; padding: 10px; margin: 10px; border-radius: 8px; }
